@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/nafsampson/Azure-CloudStore/actions/workflows/dotnet-ci.yml/badge.svg?branch=main)](https://github.com/nafsampson/Azure-CloudStore/actions/workflows/dotnet-ci.yml)
 [![Manual deployment](https://github.com/nafsampson/Azure-CloudStore/actions/workflows/deploy-apps.yml/badge.svg?branch=main)](https://github.com/nafsampson/Azure-CloudStore/actions/workflows/deploy-apps.yml)
+[![Dependabot enabled](https://img.shields.io/badge/Dependabot-enabled-025E8C?logo=dependabot&logoColor=white)](.github/dependabot.yml)
+
 [![.NET 10](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![Microsoft Azure](https://img.shields.io/badge/Microsoft-Azure-0078D4)](https://azure.microsoft.com/)
 [![Live demo](https://img.shields.io/badge/Live_demo-Open_CloudStore-4C1D95)](https://cloudstore-web-ejikat3k7myva.azurewebsites.net)
@@ -135,6 +137,10 @@ Follow [RUNNING.md](RUNNING.md) for configuration, SQL migrations, account setup
 [CI](https://github.com/nafsampson/Azure-CloudStore/actions/workflows/dotnet-ci.yml) and [manual application deployment](https://github.com/nafsampson/Azure-CloudStore/actions/runs/45986811389) have completed successfully. Pushing to `main` runs verification; it does not deploy the application. To release an update, choose **Actions → Deploy reviewed CloudStore apps → Run workflow → main**.
 
 Deployment authenticates through OpenID Connect and the `azure-production` environment, without a stored Azure client secret. A new installation needs its own environment variables, federated trust and app-scoped role assignments. Match the Azure trust subject to GitHub's emitted subject, including owner and repository IDs where present; review it after a repository rename. Infrastructure deployment requires separate setup and is not part of an application release.
+
+### Dependency maintenance
+
+[Dependabot](.github/dependabot.yml) checks NuGet packages and GitHub Actions weekly and opens pull requests when updates are available. The .NET CI workflow restores dependencies in locked mode, builds the solution, and runs automated tests before updates are reviewed for merging.
 
 ## Security and operational boundaries
 
