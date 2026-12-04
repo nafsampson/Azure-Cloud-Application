@@ -1,7 +1,7 @@
 # CloudStore
 
-[![CI](https://github.com/nafsampson/Azure-CloudStore/actions/workflows/dotnet-ci.yml/badge.svg?branch=main)](https://github.com/nafsampson/Azure-CloudStore/actions/workflows/dotnet-ci.yml)
-[![Manual deployment](https://github.com/nafsampson/Azure-CloudStore/actions/workflows/deploy-apps.yml/badge.svg?branch=main)](https://github.com/nafsampson/Azure-CloudStore/actions/workflows/deploy-apps.yml)
+[![CI](https://github.com/nafsampson/Azure-Cloud-Application/actions/workflows/dotnet-ci.yml/badge.svg?branch=main)](https://github.com/nafsampson/Azure-CloudStore/actions/workflows/dotnet-ci.yml)
+[![Manual deployment](https://github.com/nafsampson/Azure-Cloud-Application/actions/workflows/deploy-apps.yml/badge.svg?branch=main)](https://github.com/nafsampson/Azure-CloudStore/actions/workflows/deploy-apps.yml)
 [![Dependabot enabled](https://img.shields.io/badge/Dependabot-enabled-025E8C?logo=dependabot&logoColor=white)](.github/dependabot.yml)
 
 [![.NET 10](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
