@@ -69,6 +69,22 @@ flowchart TD
 
 SQL authentication uses a user-assigned managed identity. Business storage currently uses an account-key connection string held in Key Vault; this is not a fully passwordless storage implementation. The Functions host uses a separate storage account.
 
+## Repository layout
+
+```text
+src/CloudStore.Web/         MVC application and storage adapters
+src/CloudStore.Functions/   Isolated Functions worker
+src/CloudStore.Shared/      Shared models and order rules
+tests/CloudStore.Tests/     Automated tests
+infra/                     Bicep templates and parameter files
+database/                  SQL setup and restricted identity access
+monitoring/                Monitoring templates and queries
+scripts/                   Verification and maintenance utilities
+sample-data/catalog/       Sample images and manifest
+docs/images/               Application and Azure screenshots
+RUNNING.md                 Detailed setup and operations guide
+```
+
 ## Order workflow
 
 1. A customer adds a product to their cart and checks out.
@@ -214,22 +230,6 @@ Run the repository verification script from PowerShell:
 ```
 
 It restores, builds and runs the automated test suite. Tests cover account setup and session invalidation, authorization, upload validation, checkout and order transitions, local storage and Azure operation adapters. Optional Bicep validation is documented in [RUNNING.md](RUNNING.md). Automated tests complement the captured live customer-to-administrator workflow; they do not establish production readiness or email delivery.
-
-## Repository layout
-
-```text
-src/CloudStore.Web/         MVC application and storage adapters
-src/CloudStore.Functions/   Isolated Functions worker
-src/CloudStore.Shared/      Shared models and order rules
-tests/CloudStore.Tests/     Automated tests
-infra/                     Bicep templates and parameter files
-database/                  SQL setup and restricted identity access
-monitoring/                Monitoring templates and queries
-scripts/                   Verification and maintenance utilities
-sample-data/catalog/       Sample images and manifest
-docs/images/               Application and Azure screenshots
-RUNNING.md                 Detailed setup and operations guide
-```
 
 ## Credits
 
